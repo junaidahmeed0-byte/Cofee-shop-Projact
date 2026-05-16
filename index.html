@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Coffee House</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Verdana;
+}
+
+body{
+background:#fff8f0;
+}
+
+/* Navbar */
+
+header{
+background:#3e2723;
+padding:20px;
+}
+
+header ul{
+list-style:none;
+text-align:center;
+}
+
+header ul li{
+display:inline-block;
+margin:15px;
+}
+
+header ul li a{
+color:white;
+text-decoration:none;
+font-size:20px;
+transition:0.3s;
+}
+
+header ul li a:hover{
+color:#ffcc80;
+}
+
+/* Hero Section */
+
+.hero{
+display:flex;
+justify-content:space-around;
+align-items:center;
+padding:60px;
+flex-wrap:wrap;
+}
+
+.text h1{
+font-size:55px;
+color:#3e2723;
+}
+
+.text p{
+font-size:20px;
+margin-top:15px;
+}
+
+.text button{
+margin-top:20px;
+padding:12px 25px;
+background:#6d4c41;
+color:white;
+border:none;
+font-size:18px;
+border-radius:5px;
+cursor:pointer;
+transition:0.4s;
+}
+
+.text button:hover{
+background:#3e2723;
+transform:scale(1.05);
+}
+
+.hero img{
+width:400px;
+border-radius:20px;
+transition:0.5s;
+}
+
+.hero img:hover{
+transform:scale(1.05);
+}
+
+/* Coffee Cards */
+
+.coffee{
+padding:40px;
+text-align:center;
+}
+
+.coffee h2{
+font-size:40px;
+color:#3e2723;
+margin-bottom:30px;
+}
+
+.box{
+width:250px;
+background:white;
+display:inline-block;
+margin:15px;
+padding:20px;
+border-radius:15px;
+box-shadow:0px 2px 10px lightgray;
+transition:0.5s;
+}
+
+.box:hover{
+transform:translateY(-10px);
+background:#fbe9e7;
+}
+
+.box h3{
+margin-top:15px;
+color:#5d4037;
+}
+
+.box p{
+margin-top:10px;
+}
+
+/* Footer */
+
+footer{
+background:#3e2723;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</header>
+
+<div class="hero">
+
+<div class="text">
+
+<h1>Coffee House</h1>
+
+<p>Enjoy Fresh Coffee Everyday ☕</p>
+
+<button>Visit Now</button>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+
+</div>
+
+<div class="coffee">
+
+<h2>Popular Drinks</h2>
+
+<div class="box">
+
+<h3>Espresso</h3>
+
+<p>Strong and rich coffee taste.</p>
+
+</div>
+
+<div class="box">
+
+<h3>Latte</h3>
+
+<p>Soft creamy coffee for relaxation.</p>
+
+</div>
+
+<div class="box">
+
+<h3>Mocha</h3>
+
+<p>Chocolate flavored delicious coffee.</p>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>Coffee House Website</p>
+
+</footer>
+
+</body>
+</html>
